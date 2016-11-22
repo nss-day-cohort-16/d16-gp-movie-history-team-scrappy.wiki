@@ -21,6 +21,8 @@
 1. displaySearchResults(results) use 1 object will have keys of watched or unwatched, etc. hide other pages, show results in movie section, untoggle toggles.
 
 ## Open Movie Interactions
+1. getMovies(string) is an ?s search with a string
+1. getFullMovie(imdbID)
 
 ## FireBase Interactions
 1. getWatched(boolean) returns json object with either all watched=true or watched=false
