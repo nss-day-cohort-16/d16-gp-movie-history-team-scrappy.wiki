@@ -1,12 +1,27 @@
 ## Controller
 1. CreateListeners
+1. Call search(input);
+1. call showUntracked() on toggle
+1. call showTracked() on toggle
+1. call showWatched() on toggle
+1. call showFavorites() on toggle
+
 
 ## Model
 1. Check if someone is logged in (calls loadPage with argument yes or no)
+1. search(input) This function calls Firebase(input)and OpenMove(input), call compare(), displaySearchResults(results)
+1. compare(result1, result2) returns 1 json file of unique moveies
+1. showUntracked() run compare and return only results that do not have firebase uid
+1. showUnwatched() call function in Firebase
+1. showWatched()
+1. showFavorites()
 
 ## View
 1. loadPage(loggedIn) takes yes or no. show sectoin-home OR section-unwatched
+1. displaySearchResults(results) use 1 object will have keys of watched or unwatched, etc. hide other pages, show results in movie section, untoggle toggles.
 
 ## Open Movie Interactions
 
 ## FireBase Interactions
+1. getWatched(boolean) returns json object with either all watched or unwatched
+1. searchFirebase(title)
