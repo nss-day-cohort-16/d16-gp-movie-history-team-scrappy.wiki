@@ -38,3 +38,4 @@
 1. removeMovie(object)
 1. updateRating(object)
 1. sign in/sign out/sign up shit
+1. getUser() returns true or false
