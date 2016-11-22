@@ -5,8 +5,7 @@
 1. call showTracked() on toggle
 1. call showWatched() on toggle
 1. call showFavorites() on toggle
-1. listen to stars (nate will let you know how to do that once he renders stars)
-
+1. listen to stars (nate will let you know how to do that once he renders stars). call Model.UpdateRating(movieId, rating)
 
 ## Model
 1. Check if someone is logged in (calls loadPage with argument yes or no)
