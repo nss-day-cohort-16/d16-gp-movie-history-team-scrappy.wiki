@@ -9,7 +9,7 @@
 
 ## Model
 1. Check if someone is logged in (calls loadPage with argument yes or no)
-1. search(input) This function calls Firebase(input)and OpenMove(input), call compare(), renderMovies(object, search)
+1. search(input) This function calls Firebase.searchFirebase(input)and OpenMovies.getMovies(input), call compare(), renderMovies(object, search)
 1. compare(result1, result2) returns 1 json file of unique moveies
 1. showUntracked() run compare and return only results that do not have firebase uid, then call renderMovies(object, untracked)
 1. showUnwatched() will call getWatched(false), then call renderMovies(object, unwatched)
