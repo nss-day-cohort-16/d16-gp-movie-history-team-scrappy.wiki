@@ -9,18 +9,18 @@
 
 ## Model
 1. Check if someone is logged in (calls loadPage with argument yes or no)
-1. search(input) This function calls Firebase(input)and OpenMove(input), call compare(), displaySearchResults(results)
+1. search(input) This function calls Firebase(input)and OpenMove(input), call compare(), renderMovies(object, search)
 1. compare(result1, result2) returns 1 json file of unique moveies
-1. showUntracked() run compare and return only results that do not have firebase uid
-1. showUnwatched() will call getWatched(false)
-1. showWatched() will call getWatched(true)
-1. showFavorites(), then call
+1. showUntracked() run compare and return only results that do not have firebase uid, then call renderMovies(object, untracked)
+1. showUnwatched() will call getWatched(false), then call renderMovies(object, unwatched)
+1. showWatched() will call getWatched(true), then call renderMovies(object, watched)
+1. showFavorites(), then call renderMovies(object, favorites)
 1. AddMovie
 
 ## View
 1. loadPage(loggedIn) takes yes or no. show sectoin-home OR section-unwatched
-1. displaySearchResults(results) use 1 object will have keys of watched or unwatched, etc. hide other pages, show results in movie section, untoggle toggles.
-1. renderMovies(object, state)
+1. renderMovies(object, state) state switches = favorites, watched, unwatched, untracked, search (hide correct toggles, display correct container, push results)
+1. renderCard(tracked), boolean argument
 
 ## Open Movie Interactions
 1. getMovies(string) is an ?s search with a string
