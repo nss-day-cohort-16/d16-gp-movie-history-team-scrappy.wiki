@@ -9,7 +9,7 @@
 
 ## Model
 1. Check if someone is logged in (calls loadPage with argument yes or no)
-1. search(input) This function calls Firebase.searchFirebase(input)and OpenMovies.getMovies(input), call compare(), renderMovies(object, search)
+1. search(input): use getUser() then call Firebase.searchFirebase(input) if applicable and OpenMovies.getMovies(input), save input, and call signIn something, then call compare(), renderMovies(object, search)
 1. compare(result1, result2) returns 1 json file of unique moveies
 1. showUntracked() run compare and return only results that do not have firebase uid, then call renderMovies(object, untracked)
 1. showUnwatched() will call getWatched(false), then call renderMovies(object, unwatched)
@@ -18,7 +18,8 @@
 1. AddMovie(movieId) will call getFullMovie(imdbID), call Firebase.addMovie(object), call renderCard(object)
 1. DeleteMovie(movieId) will call hideMovie(), 
 1. UpdateRating(movieId) will change object then call renderCard(object) with new object
-1. addToWatchList(movieId) push new object to firebase will call renderCard(object), 
+1. addToWatchList(movieId) push new object to firebase will call renderCard(object),
+1. Call getUser() on page load, then call LoadPage(loggedIn).
 
 ## View
 1. loadPage(loggedIn) takes yes or no. show sectoin-home OR section-unwatched
