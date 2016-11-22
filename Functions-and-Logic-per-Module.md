@@ -37,3 +37,4 @@
 1. addMovie(object)
 1. removeMovie(object)
 1. updateRating(object)
+1. sign in/sign out/sign up shit
