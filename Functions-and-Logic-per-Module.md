@@ -15,7 +15,7 @@
 1. showUnwatched() will call getWatched(false), then call renderMovies(object, unwatched)
 1. showWatched() will call getWatched(true), then call renderMovies(object, watched)
 1. showFavorites(), then call renderMovies(object, favorites)
-1. AddMovie(movieId) will call renderCard(object), 
+1. AddMovie(movieId) will call getFullMovie(imdbID), call Firebase.addMovie(object), call renderCard(object)
 1. DeleteMovie(movieId) will call hideMovie(), 
 1. UpdateRating(movieId) will change object then call renderCard(object) with new object
 1. addToWatchList(movieId) push new object to firebase will call renderCard(object), 
