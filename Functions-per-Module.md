@@ -1,1 +1,9 @@
-Welcome to the d16-gp-movie-history-team-scrappy wiki!
+## Controller
+
+## Model
+
+## View
+
+## Open Movie Interactions
+
+## FireBase Interactions
