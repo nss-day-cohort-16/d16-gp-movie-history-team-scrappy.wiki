@@ -12,8 +12,8 @@
 1. search(input) This function calls Firebase(input)and OpenMove(input), call compare(), displaySearchResults(results)
 1. compare(result1, result2) returns 1 json file of unique moveies
 1. showUntracked() run compare and return only results that do not have firebase uid
-1. showUnwatched() call function in Firebase
-1. showWatched()
+1. showUnwatched() will call getWatched(false)
+1. showWatched() will call getWatched(true)
 1. showFavorites()
 
 ## View
@@ -23,5 +23,7 @@
 ## Open Movie Interactions
 
 ## FireBase Interactions
-1. getWatched(boolean) returns json object with either all watched or unwatched
+1. getWatched(boolean) returns json object with either all watched=true or watched=false
 1. searchFirebase(title)
+1. getFavorites() returns json object with rating = 10
+
