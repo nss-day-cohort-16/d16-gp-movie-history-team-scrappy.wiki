@@ -5,6 +5,7 @@
 1. call showTracked() on toggle
 1. call showWatched() on toggle
 1. call showFavorites() on toggle
+1. listen to stars (nate will let you know how to do that once he renders stars)
 
 
 ## Model
