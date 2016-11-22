@@ -14,11 +14,13 @@
 1. showUntracked() run compare and return only results that do not have firebase uid
 1. showUnwatched() will call getWatched(false)
 1. showWatched() will call getWatched(true)
-1. showFavorites()
+1. showFavorites(), then call
+1. AddMovie
 
 ## View
 1. loadPage(loggedIn) takes yes or no. show sectoin-home OR section-unwatched
 1. displaySearchResults(results) use 1 object will have keys of watched or unwatched, etc. hide other pages, show results in movie section, untoggle toggles.
+1. renderMovies(object, state)
 
 ## Open Movie Interactions
 1. getMovies(string) is an ?s search with a string
