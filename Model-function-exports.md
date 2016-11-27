@@ -1,3 +1,4 @@
+```
 module.exports = {ModeltestFunction,
                   searchAll,
                   showUntracked,
@@ -10,3 +11,4 @@ module.exports = {ModeltestFunction,
                   logIn,
                   logOut,
                   loggedUser}; // logic functions for controllers
+```
